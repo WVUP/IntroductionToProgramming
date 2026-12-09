@@ -21,7 +21,7 @@ Before we start getting into the technical details and how to write the code for
 ## Objects
 An architect is looking to build a new housing development. They generally start out with some sort of conceptual design. This is our object. An ***object***, in the context of programming, is a person, place, thing, or idea that we want to replicate in a digital format. In our case, the architect wants to build a house. In order to do this, they will need to create a set of instructions so that the construction company has something to build from.
 
-<caption><strong>Figure 2.1: "House" by Jason Pratt is licensed under CC BY 2.0.</strong></caption>
+<caption><strong>Figure 2.1: Objects are the physical item or abstract idea we want to create digitally.</strong></caption>
 
 ![Exterior view of a two-story dark red brick Craftsman-style house with a covered front porch, white trim, and a small front yard.](./assets/2-1_House.jpg)
 
@@ -32,7 +32,7 @@ The blueprints that are developed by the architect give details as to the number
 From a programming perspective, this blueprint is a ***class***. It's a series of instructions that the application can use to build our digital objects. It contains all of the characteristics of our object, as well as a series of actions that our object can perform.
 
 
-<caption><strong>Figure 2.2: "House Plans: Ground Floor" by Fugue is licensed under CC BY-SA 2.0.</strong></caption>
+<caption><strong>Figure 2.2: Classes are like the blueprints to build our objects.</strong></caption>
 
 ![Architectural floor plan labeled showing a residential layout with a kitchen, TV corner, living room, dining area, central entrance hall, laundry room, and bathroom.](./assets/2-2_Blueprint.jpg)
 
@@ -42,7 +42,7 @@ From a programming perspective, this blueprint is a ***class***. It's a series o
 Let's say the construction company builds five houses from these blueprints. As people start buying and moving into those houses, they will add their own spin to it. They will paint the rooms. They will start decorating, and store their stuff in the closets. They will make the house unique. 
 
 
-<caption><strong>Figure 2.3: "Little Neighborhood" by Rachel Elaine. is licensed under CC BY 2.0.</strong></caption>
+<caption><strong>Figure 2.3: Even though instances are unique, they are still built from the same class blueprint.</strong></caption>
 
 ![High-angle aerial photograph of a suburban residential neighborhood featuring rows of multi-unit townhomes, green lawns, winding streets, and carports.](./assets/2-3_Neighborhood.jpg)
 
@@ -786,3 +786,11 @@ These are the only locations where you are permitted to assign a value to a cons
 29.	Why is knowing the state of an instance important for debugging?
 30.	What is a constant variable in Java, and how is it declared?
 31.	What naming conventions should be used for constants?
+
+# Attributions
+
+- <p class="attribution">"<a rel="noopener noreferrer" href="https://www.flickr.com/photos/84108876@N00/187943195">House</a>" by <a rel="noopener noreferrer" href="https://www.flickr.com/photos/84108876@N00">Jason Pratt</a> is licensed under <a rel="noopener noreferrer" href="https://creativecommons.org/licenses/by/2.0/?ref=openverse">CC BY 2.0 <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="height: 1em; margin-right: 0.125em; display: inline;" /><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="height: 1em; margin-right: 0.125em; display: inline;" /></a>.</p>
+
+- "House Plans: Ground Floor" by Fugue is licensed under CC BY-SA 2.0.
+
+- <p class="attribution">"<a rel="noopener noreferrer" href="https://www.flickr.com/photos/46434953@N07/9529996261">Little Neighborhood</a>" by <a rel="noopener noreferrer" href="https://www.flickr.com/photos/46434953@N07">Rachel Elaine.</a> is licensed under <a rel="noopener noreferrer" href="https://creativecommons.org/licenses/by/2.0/?ref=openverse">CC BY 2.0 <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="height: 1em; margin-right: 0.125em; display: inline;" /><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="height: 1em; margin-right: 0.125em; display: inline;" /></a>.</p>
