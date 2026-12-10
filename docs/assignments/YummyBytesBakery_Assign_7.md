@@ -79,7 +79,9 @@ Includes content from [Appendix IV: Enumterated Types](../app4_EnumeratedTypes.m
     - Insert these local instances into the appropriate pastry menu HashMap where the name of your pastry is the key, and the local instance is the value.
     - Insert the same local instances into the pastry's recipe ArrayList.
 
-4.	Create three new methods called *printCookieMenu()*, *printMuffinMenu()*, and *printDoughnutMenu()*. In these methods, do the following:
+4. Add calls to *createCookieMenu()*, *createMuffinMenu()*, and *createDoughnutMenu()* to the constructor.
+   
+5.	Create three new methods called *printCookieMenu()*, *printMuffinMenu()*, and *printDoughnutMenu()*. In these methods, do the following:
 
     - Print a header for the menu (e.g. "Doughnut Menu:")
     - Loop through each key in the appropriate pastry menu HashMap.
@@ -93,14 +95,14 @@ Includes content from [Appendix IV: Enumterated Types](../app4_EnumeratedTypes.m
         Apple Fritter
     </pre></figure>
 	
-5.	Update the *open()* method to call *printCookieMenu()*, *printMuffinMenu()*, and *printDoughnutMenu()* for cases 1, 2, and 3, respectively.
+6.	Update the *open()* method to call *printCookieMenu()*, *printMuffinMenu()*, and *printDoughnutMenu()* for cases 1, 2, and 3, respectively.
 	
-6.	Update the *printOrderCookies()*, *printOrderDoughnuts()*, and *printOrderMuffins()* methods. After capturing what type of pastry the end user wants to order, check to see if the appropriate pastry menu has that option available.
+7.	Update the *printOrderCookies()*, *printOrderDoughnuts()*, and *printOrderMuffins()* methods. After capturing what type of pastry the end user wants to order, check to see if the appropriate pastry menu has that option available.
 
     - If that option is available, continue on to ask how many pastries they wish to order. This should already be set up from prior assignments.
     - If the option is not available, notify the end user that their selection is not available and try again.
 	
-7.	Create four new methods called *printVeganPastries()*, *printGlutenFreePastries()*, *printSugarFreePastries()*, and *printReducedFatPastries()*. All four methods do not bring in any additional data or return any values. In each of these methods, do the following:
+8.	Create four new methods called *printVeganPastries()*, *printGlutenFreePastries()*, *printSugarFreePastries()*, and *printReducedFatPastries()*. All four methods do not bring in any additional data or return any values. In each of these methods, do the following:
 
     - Display the data stored in the type variable of the appropriate DietaryOption enum. For example, in the *printVeganPastries()* method, print the type associated with the *VEGAN* DietaryOption enum.
     - Display a header for the pastry type (i.e. Cookie)
@@ -119,7 +121,7 @@ Includes content from [Appendix IV: Enumterated Types](../app4_EnumeratedTypes.m
     </pre></figure>
 
 
-8.	Add the following method calls to the open() method's case 4 ("See Dietary Options")
+9.	Add the following method calls to the open() method's case 4 ("See Dietary Options")
     - *printVeganPastries()*
     - *printGlutenFreePastries()*
     - *printSugarFreePastries()*
